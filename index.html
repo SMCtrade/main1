@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stop Hunt - умный ассистент</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="min-h-screen bg-background text-foreground">
+      <!-- Header Navigation -->
+      <nav class="nav">
+        <div class="nav-left">
+          <div class="logo">
+            <div class="logo-icon"></div>
+            <span class="logo-text">Stop Hunt</span>
+          </div>
+          <div class="nav-links">
+            <a href="#" class="nav-link">Домой</a>
+            <a href="#" class="nav-link">Сигналы</a>
+            <a href="#" class="nav-link">Аналитика</a>
+          </div>
+        </div>
+        <div class="nav-right">
+          <button class="btn-login" onclick="openModal('loginModal')">
+            Логин
+          </button>
+          <button class="btn-signup" onclick="openModal('registerModal')">
+            Регистрация
+          </button>
+        </div>
+      </nav>
+
+      <!-- Hero Section -->
+      <main class="container">
+        <div class="hero">
+          <h1 class="hero-title">
+            Смарт мани концепция<span class="emoji">🤖</span
+            ><span class="emoji">📊</span>
+          </h1>
+          <p class="hero-subtitle">
+            Лайв аналитика, прогнозы<br />
+            и полная автоматизация.
+          </p>
+          <button class="btn-cta" onclick="openModal('registerModal')">
+            Попробовать ▶
+          </button>
+        </div>
+
+        <div class="chart-layout">
+          <div class="chart-container">
+            <img
+              src="img/chart.webp"
+              alt="Pixel trading chart"
+              class="chart-image"
+            />
+          </div>
+          <div class="chart-labels">
+            <div class="chart-label">FOREX</div>
+            <div class="chart-label">INDEX</div>
+            <div class="chart-label">METALL</div>
+            <div class="chart-label">
+              CRYPTO<sup class="soon">soon</sup>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animation Section -->
+        <div class="animation-section">
+          <div class="animation-container">
+            <div class="banner-runner">
+              <div class="smartmoney-banner">
+                <span class="banner-text">
+                  <span class="letter" style="--delay: 0">S</span>
+                  <span class="letter" style="--delay: 1">M</span>
+                  <span class="letter" style="--delay: 2">A</span>
+                  <span class="letter" style="--delay: 3">R</span>
+                  <span class="letter" style="--delay: 4">T</span>
+                  <span class="letter" style="--delay: 5">M</span>
+                  <span class="letter" style="--delay: 6">O</span>
+                  <span class="letter" style="--delay: 7">N</span>
+                  <span class="letter" style="--delay: 8">E</span>
+                  <span class="letter" style="--delay: 9">Y</span>
+                </span>
+              </div>
+            </div>
+            <div class="mario-runner">
+              <img
+                src="img/mario.gif"
+                alt="Running Mario"
+                class="mario-sprite"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">💡</div>
+            <h3 class="feature-title">Smart strategies</h3>
+            <p class="feature-desc">Build and deploy custom logic</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">⚡️</div>
+            <h3 class="feature-title">Fast execution</h3>
+            <p class="feature-desc">Never miss market moves</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3 class="feature-title">Multi-market</h3>
+            <p class="feature-desc">Trade across assets</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🔔</div>
+            <h3 class="feature-title">Live signals</h3>
+            <p class="feature-desc">Get instant trade alerts</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📈</div>
+            <h3 class="feature-title">Analytics</h3>
+            <p class="feature-desc">Visualize performance</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🤖</div>
+            <h3 class="feature-title">Automated bots</h3>
+            <p class="feature-desc">Run strategies 24/7</p>
+          </div>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="comparison-section">
+          <h2 class="comparison-title">🎮 Choose your fighter</h2>
+
+          <div class="comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th></th>
+                  <th class="human-col">
+                    <div class="col-header">
+                      <div class="pixel-indicator"></div>
+                      🧠 Human trader
+                    </div>
+                  </th>
+                  <th class="bot-col">
+                    <div class="col-header">
+                      <div class="pixel-indicator"></div>
+                      🤖 Bot trader
+                    </div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="row-label">Скорость</td>
+                  <td class="human-cell">🐢 Медленно</td>
+                  <td class="bot-cell">⚡ Мгновенно</td>
+                </tr>
+                <tr>
+                  <td class="row-label">Эмо��ии</td>
+                  <td class="human-cell">😡 Страх, жадность, FOMO</td>
+                  <td class="bot-cell">❌ Без эмоций</td>
+                </tr>
+                <tr>
+                  <td class="row-label">Фокус</td>
+                  <td class="human-cell">🤯 Устаёт, ошибается</td>
+                  <td class="bot-cell">🟢 Работает 24/7</td>
+                </tr>
+                <tr>
+                  <td class="row-label">Реакция</td>
+                  <td class="human-cell">🐌 Задержка в решениях</td>
+                  <td class="bot-cell">⚙️ Мгновенная реакция</td>
+                </tr>
+                <tr>
+                  <td class="row-label">Контроль рисков</td>
+                  <td class="human-cell">🎲 Интуиция</td>
+                  <td class="bot-cell">📊 Стратегии и лимиты</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Choice Buttons -->
+          <div class="choice-buttons">
+            <button class="btn-choice">▶️ Choose Human</button>
+            <button class="btn-choice btn-choice-bot">▶️ Choose Bot</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-copyright">©2024 TRADEBOT</div>
+
+          <div class="footer-center">
+            <div class="footer-logo">
+              <div class="footer-logo-icon"></div>
+            </div>
+            <div class="footer-lang">
+              <span class="lang-active">EN</span> |
+              <span class="lang-inactive">RU</span>
+            </div>
+          </div>
+
+          <div class="footer-social">
+            <a href="#" class="social-link">
+              <img src="img/facebook.webp" alt="Facebook" class="social-icon" />
+            </a>
+            <a href="#" class="social-link">
+              <img
+                src="img/instagram.webp"
+                alt="Instagram"
+                class="social-icon"
+              />
+            </a>
+            <a href="#" class="social-link">
+              <img src="img/twitter.webp" alt="Twitter" class="social-icon" />
+            </a>
+            <a href="#" class="social-link">
+              <img src="img/linkedin.webp" alt="LinkedIn" class="social-icon" />
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Модальные окна -->
+    <!-- Модальное окно логина -->
+    <div
+      id="loginModal"
+      class="modal-overlay"
+      onclick="closeModal('loginModal')"
+    >
+      <div class="modal-container" onclick="event.stopPropagation()">
+        <div class="modal-header">
+          <h2 class="modal-title">🎮 ЛОГИН</h2>
+          <button class="modal-close" onclick="closeModal('loginModal')">
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <form class="nes-form" id="loginForm">
+            <div class="form-group">
+              <label class="form-label" for="loginEmail">EMAIL:</label>
+              <input
+                type="email"
+                id="loginEmail"
+                name="email"
+                class="form-input"
+                required
+                placeholder="player@example.com"
+              />
+              <div class="error-message" id="loginEmailError"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loginPassword">ПАРОЛЬ:</label>
+              <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                class="form-input"
+                required
+                placeholder="••••••••"
+              />
+              <div class="error-message" id="loginPasswordError"></div>
+            </div>
+
+            <button type="submit" class="form-button">ВОЙТИ</button>
+          </form>
+
+          <div class="modal-link">
+            <a href="#" onclick="switchModal('loginModal', 'registerModal')">
+              НЕТ АККАУНТА? РЕГИСТРАЦИЯ
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Модальное окно регистрации -->
+    <div
+      id="registerModal"
+      class="modal-overlay"
+      onclick="closeModal('registerModal')"
+    >
+      <div class="modal-container" onclick="event.stopPropagation()">
+        <div class="modal-header">
+          <h2 class="modal-title">🎮 РЕГИСТРАЦИЯ</h2>
+          <button class="modal-close" onclick="closeModal('registerModal')">
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <form class="nes-form" id="registerForm">
+            <div class="form-group">
+              <label class="form-label" for="registerUsername"
+                >ИМЯ ИГРОКА:</label
+              >
+              <input
+                type="text"
+                id="registerUsername"
+                name="username"
+                class="form-input"
+                required
+                placeholder="PLAYER_NAME"
+                minlength="3"
+                maxlength="20"
+              />
+              <div class="error-message" id="registerUsernameError"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="registerEmail">EMAIL:</label>
+              <input
+                type="email"
+                id="registerEmail"
+                name="email"
+                class="form-input"
+                required
+                placeholder="player@example.com"
+              />
+              <div class="error-message" id="registerEmailError"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="registerPassword">ПАРОЛЬ:</label>
+              <input
+                type="password"
+                id="registerPassword"
+                name="password"
+                class="form-input"
+                required
+                placeholder="•���••••••"
+                minlength="6"
+              />
+              <div class="error-message" id="registerPasswordError"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="registerPasswordConfirm"
+                >ПОВТОР ПАРОЛЯ:</label
+              >
+              <input
+                type="password"
+                id="registerPasswordConfirm"
+                name="passwordConfirm"
+                class="form-input"
+                required
+                placeholder="••••••••"
+              />
+              <div
+                class="error-message"
+                id="registerPasswordConfirmError"
+              ></div>
+            </div>
+
+            <button type="submit" class="form-button">
+              ЗАРЕГИСТРИРОВАТЬСЯ
+            </button>
+          </form>
+
+          <div class="modal-link">
+            <a href="#" onclick="switchModal('registerModal', 'loginModal')">
+              УЖЕ ЕСТЬ АККАУНТ? ЛОГИН
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

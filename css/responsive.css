@@ -1,0 +1,171 @@
+/* =================================================================
+   АДАПТИВНЫЕ СТИЛИ - МОБАЙЛ FIRST ПОДХОД
+   ================================================================= */
+
+/* =================================================================
+   ПЛАНШЕТЫ (640px и выше)
+   ================================================================= */
+
+@media (min-width: 640px) {
+  /* Навигация */
+  .nav {
+    padding: var(--spacing-base) var(--spacing-lg);
+  }
+
+  /* Секция героя */
+  .hero-title,
+  .hero-subtitle {
+    font-size: var(--font-3xl);
+  }
+
+  /* Сетка возможностей */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Кнопки выбора */
+  .choice-buttons {
+    flex-direction: row;
+  }
+
+  /* Подвал */
+  .footer-content {
+    flex-direction: row;
+  }
+
+  .footer-copyright {
+    order: 1;
+  }
+  .footer-center {
+    order: 2;
+  }
+  .footer-social {
+    order: 3;
+  }
+
+  /* График */
+  .chart-image {
+    width: 75%;
+  }
+
+  /* Анимация - планшеты */
+  .animation-container {
+    height: 140px;
+  }
+
+  .mario-runner,
+  .follower-runner {
+    width: 144px;
+    height: 144px;
+  }
+
+  .banner-text {
+    font-size: 18px;
+  }
+
+  /* Модальные окна на планшетах */
+  .modal-container {
+    max-width: 450px;
+  }
+}
+
+/* =================================================================
+   СРЕДНИЕ ПЛАНШЕТЫ (768px и выше)
+   ================================================================= */
+
+@media (min-width: 768px) {
+  /* Навигация */
+  .nav {
+    padding: var(--spacing-base) var(--spacing-xl);
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  /* Секция героя */
+  .hero-title,
+  .hero-subtitle {
+    font-size: var(--font-4xl);
+  }
+
+  /* График */
+  .chart-image {
+    width: 66%;
+  }
+}
+
+/* =================================================================
+   ДЕСКТОП (1024px и выше)
+   ================================================================= */
+
+@media (min-width: 1024px) {
+  /* Навигация */
+  .nav {
+    padding: var(--spacing-base) var(--spacing-3xl);
+  }
+
+  /* Секция героя */
+  .hero-title,
+  .hero-subtitle {
+    font-size: var(--font-5xl);
+  }
+
+  /* Сетка возможностей */
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* График */
+  .chart-image {
+    width: 50%;
+  }
+
+  /* Анимация - десктоп */
+  .animation-container {
+    height: 160px;
+  }
+
+  .mario-runner,
+  .follower-runner {
+    width: 168px;
+    height: 168px;
+  }
+
+  .banner-text {
+    font-size: 20px;
+  }
+}
+
+/* =================================================================
+   БОЛЬШИЕ ЭКРАНЫ (1280px и выше)
+   ================================================================= */
+
+@media (min-width: 1280px) {
+  /* Навигация */
+  .nav {
+    padding: var(--spacing-base) var(--spacing-2xl) var(--spacing-2xl);
+  }
+
+  /* Секция героя */
+  .hero-title,
+  .hero-subtitle {
+    font-size: var(--font-6xl);
+  }
+
+  /* Анимация - большие экраны */
+  .animation-container {
+    height: 180px;
+    max-width: 1200px;
+  }
+
+  .mario-runner,
+  .follower-runner {
+    width: 192px;
+    height: 192px;
+  }
+
+  .banner-text {
+    font-size: 22px;
+  }
+}

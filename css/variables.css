@@ -1,0 +1,63 @@
+/* =================================================================
+   CSS ПЕРЕМЕННЫЕ И ДИЗАЙН-ТОКЕНЫ
+   ================================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+:root {
+  /* Цвета основной палитры */
+  --background: hsl(221, 39%, 11%);
+  --foreground: hsl(0, 0%, 100%);
+  --card: hsl(224, 71%, 4%);
+  --card-foreground: hsl(0, 0%, 100%);
+  --primary: hsl(262, 100%, 71%);
+  --primary-foreground: hsl(0, 0%, 0%);
+  --primary-hover: hsl(262, 100%, 65%);
+  --secondary: hsl(215, 27.9%, 16.9%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(215, 27.9%, 16.9%);
+  --muted-foreground: hsl(217.9, 10.6%, 64.9%);
+  --accent: hsl(215, 27.9%, 16.9%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(215, 27.9%, 16.9%);
+  --input: hsl(215, 27.9%, 16.9%);
+  --ring: hsl(120, 100%, 50%);
+
+  /* Система отступов */
+  --spacing-xs: 0.5rem; /* 8px */
+  --spacing-sm: 0.75rem; /* 12px */
+  --spacing-base: 1rem; /* 16px */
+  --spacing-lg: 1.5rem; /* 24px */
+  --spacing-xl: 2rem; /* 32px */
+  --spacing-2xl: 4rem; /* 64px */
+  --spacing-3xl: 6rem; /* 96px */
+
+  /* Система радиусов скругления */
+  --radius: 0.5rem; /* 8px */
+  --radius-sm: 4px; /* 4px */
+  --radius-lg: 8px; /* 8px */
+
+  /* Типографическая шкала */
+  --font-xs: 0.7rem; /* 11.2px */
+  --font-sm: 0.8rem; /* 12.8px */
+  --font-base: 1rem; /* 16px */
+  --font-lg: 1.1rem; /* 17.6px */
+  --font-xl: 1.2rem; /* 19.2px */
+  --font-2xl: 1.5rem; /* 24px */
+  --font-3xl: 1.6rem; /* 25.6px */
+  --font-4xl: 2rem; /* 32px */
+  --font-5xl: 2.4rem; /* 38.4px */
+  --font-6xl: 2.8rem; /* 44.8px */
+
+  /* Вр��менные промежутки анимаций */
+  --transition-fast: 0.1s;
+  --transition-base: 0.2s;
+  --transition-slow: 0.3s;
+
+  /* Z-index слои для управления наложением */
+  --z-mario: 10;
+  --z-coin: 11;
+  --z-modal: 1000;
+}

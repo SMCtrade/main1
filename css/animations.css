@@ -1,0 +1,217 @@
+/* =================================================================
+   АНИМАЦИИ И ДВИЖУЩИЕСЯ ЭЛЕМЕНТЫ
+   ================================================================= */
+
+/* =================================================================
+   АНИМИРОВАННЫЕ ЭЛЕМЕНТЫ
+   ================================================================= */
+
+/* Бегущий баннер SMARTMONEY */
+.banner-runner {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  will-change: transform;
+  animation: banner-run 10s linear infinite;
+  backface-visibility: hidden;
+  z-index: var(--z-coin);
+  pointer-events: none;
+}
+
+/* Марио - главный персонаж */
+.mario-runner {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 120px;
+  will-change: transform;
+  animation: mario-run 10s linear infinite;
+  backface-visibility: hidden;
+  z-index: var(--z-mario);
+  pointer-events: none;
+}
+
+/* Персонажи-последователи */
+.follower-runner {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 120px;
+  will-change: transform;
+  animation: mario-run 10s linear infinite;
+  backface-visibility: hidden;
+  z-index: calc(var(--z-mario) - 1);
+  pointer-events: none;
+}
+
+/* Позиционирование каждого последователя с отступом 100px */
+.follower-1 {
+  animation: follower-run-1 10s linear infinite;
+}
+
+.follower-2 {
+  animation: follower-run-2 10s linear infinite;
+}
+
+.follower-3 {
+  animation: follower-run-3 10s linear infinite;
+}
+
+/* =================================================================
+   СТИЛИ СПРАЙТОВ
+   ================================================================= */
+
+.mario-sprite,
+.follower-sprite {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* Пиксельное отображение для ретро-эффекта */
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  backface-visibility: hidden;
+}
+
+/* =================================================================
+   АНИМИРОВАННЫЙ ТЕКСТ SMARTMONEY
+   ================================================================= */
+
+.smartmoney-banner {
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.banner-text {
+  font-family: "Press Start 2P", monospace;
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--primary);
+  text-shadow:
+    2px 2px 0 var(--background),
+    4px 4px 0 rgba(0, 0, 0, 0.5);
+  letter-spacing: 2px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: baseline;
+}
+
+/* Отдельные буквы для волнового эффекта */
+.letter {
+  display: inline-block;
+  animation: letter-wave 1.2s steps(8, end) infinite;
+  animation-delay: calc(var(--delay) * 0.08s);
+  transform-origin: center bottom;
+  will-change: transform;
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
+
+/* =================================================================
+   KEYFRAMES - ОСНОВНЫЕ ТРАЕКТОРИИ ДВИЖЕНИЯ
+   ================================================================= */
+
+/* Движение баннера SMARTMONEY - всегда впереди всех */
+@keyframes banner-run {
+  0% {
+    transform: translateY(-50%) translateX(10vw);
+  }
+  100% {
+    transform: translateY(-50%) translateX(130vw);
+  }
+}
+
+/* Движение Марио */
+@keyframes mario-run {
+  0% {
+    transform: translateY(-50%) translateX(-30vw);
+  }
+  100% {
+    transform: translateY(-50%) translateX(110vw);
+  }
+}
+
+/* Движение первого последователя (отступ 100px от Марио) */
+@keyframes follower-run-1 {
+  0% {
+    transform: translateY(-50%) translateX(-40vw);
+  }
+  100% {
+    transform: translateY(-50%) translateX(100vw);
+  }
+}
+
+/* Движение второго последователя (отступ 200px от Марио) */
+@keyframes follower-run-2 {
+  0% {
+    transform: translateY(-50%) translateX(-50vw);
+  }
+  100% {
+    transform: translateY(-50%) translateX(90vw);
+  }
+}
+
+/* Движение третьего последователя (отступ 300px от Марио) */
+@keyframes follower-run-3 {
+  0% {
+    transform: translateY(-50%) translateX(-60vw);
+  }
+  100% {
+    transform: translateY(-50%) translateX(80vw);
+  }
+}
+
+/* =================================================================
+   АНИМАЦИЯ БУКВ - ПИКСЕЛЬНЫЙ ВОЛНОВОЙ ЭФФЕКТ
+   ================================================================= */
+
+@keyframes letter-wave {
+  0% {
+    transform: translateY(0px) scaleY(1) skewX(0deg);
+  }
+  12.5% {
+    transform: translateY(-4px) scaleY(1.2) skewX(3deg);
+  }
+  25% {
+    transform: translateY(-4px) scaleY(1.2) skewX(3deg);
+  }
+  37.5% {
+    transform: translateY(0px) scaleY(0.8) skewX(0deg);
+  }
+  50% {
+    transform: translateY(0px) scaleY(0.8) skewX(0deg);
+  }
+  62.5% {
+    transform: translateY(4px) scaleY(1.2) skewX(-3deg);
+  }
+  75% {
+    transform: translateY(4px) scaleY(1.2) skewX(-3deg);
+  }
+  87.5% {
+    transform: translateY(0px) scaleY(1) skewX(0deg);
+  }
+  100% {
+    transform: translateY(0px) scaleY(1) skewX(0deg);
+  }
+}
+
+/* =================================================================
+   ВСПОМОГАТЕЛЬНЫЕ АНИМАЦИИ
+   ================================================================= */
+
+/* Пульсация для индикаторов */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

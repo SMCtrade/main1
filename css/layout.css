@@ -1,0 +1,221 @@
+/* =================================================================
+   МАКЕТЫ И СТРУКТУРА СТРАНИЦЫ
+   ================================================================= */
+
+/* Основной контейнер для центрирования контента */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-base);
+}
+
+/* =================================================================
+   НАВИГАЦИЯ
+   ================================================================= */
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-base);
+  border-bottom: 2px solid var(--border);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-base);
+}
+
+.nav-links {
+  display: none;
+  gap: var(--spacing-lg);
+}
+
+/* Логотип компании */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.logo-icon {
+  width: 24px;
+  height: 24px;
+  background-color: var(--primary);
+  border-radius: var(--radius-sm);
+}
+
+.logo-text {
+  font-size: var(--font-lg);
+  font-weight: bold;
+}
+
+/* =================================================================
+   ГЛАВНАЯ СЕКЦИЯ (ГЕРОЙ)
+   ================================================================= */
+
+.hero {
+  text-align: center;
+  max-width: 800px;
+  margin: var(--spacing-2xl) auto;
+}
+
+.hero-title {
+  font-size: var(--font-xl);
+  font-weight: bold;
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-size: var(--font-xl);
+  color: var(--muted-foreground);
+  margin-bottom: var(--spacing-xl);
+  line-height: 1.2;
+}
+
+.emoji {
+  display: inline-block;
+}
+
+/* =================================================================
+   СЕКЦИЯ ГРАФИКА
+   ================================================================= */
+
+.chart-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.chart-image {
+  max-width: 100%;
+  height: auto;
+  width: 100%;
+}
+
+/* =================================================================
+   СЕКЦИЯ АНИМАЦИИ
+   ================================================================= */
+
+.animation-section {
+  margin: var(--spacing-xl) 0;
+  padding: var(--spacing-xl) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.animation-container {
+  position: relative;
+  height: 120px;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+/* =================================================================
+   СЕКЦИЯ ВОЗМОЖНОСТЕЙ (ФИЧИ)
+   ================================================================= */
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-3xl);
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =================================================================
+   СЕКЦИЯ СРАВНЕНИЯ
+   ================================================================= */
+
+.comparison-section {
+  max-width: 1000px;
+  margin: var(--spacing-3xl) auto var(--spacing-2xl);
+}
+
+.choice-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base);
+  justify-content: center;
+  margin-top: var(--spacing-xl);
+}
+
+/* =================================================================
+   ПОДВАЛ САЙТА
+   ================================================================= */
+
+.footer {
+  background-color: #000;
+  color: white;
+  padding: var(--spacing-xl) 0;
+  margin-top: var(--spacing-3xl);
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-base);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-base);
+}
+
+.footer-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  order: 1;
+}
+
+.footer-logo {
+  width: 48px;
+  height: 48px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-xs);
+}
+
+.footer-logo-icon {
+  width: 24px;
+  height: 24px;
+  background-color: var(--primary);
+  border-radius: var(--radius-sm);
+}
+
+.footer-social {
+  display: flex;
+  gap: var(--spacing-base);
+  order: 3;
+}
+
+.footer-copyright {
+  font-size: var(--font-sm);
+  order: 2;
+}
+
+.footer-lang {
+  font-size: var(--font-xs);
+}
+
+.lang-active {
+  color: white;
+}
+
+.lang-inactive {
+  color: #666;
+}
