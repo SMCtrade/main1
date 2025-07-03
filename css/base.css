@@ -15,14 +15,8 @@ body {
   color: var(--foreground);
   font-family: "Press Start 2P", monospace;
   line-height: 1.5;
-  /* Пиксельная сетка для ретро-эффекта */
-  background-image:
-    linear-gradient(rgba(128, 128, 128, 0.3) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(128, 128, 128, 0.3) 1px, transparent 1px);
-  background-size: 16px 16px;
-  background-position:
-    0 0,
-    0 0;
+  /* background-image: none; */
+  /* Удалена сетка */
   overflow-x: hidden;
 }
 

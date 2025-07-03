@@ -85,6 +85,14 @@
 .smartmoney-banner {
   position: relative;
   transform-style: preserve-3d;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.1rem;
+  font-weight: normal;
+  color: #a78bfa;
+  text-shadow: 2px 2px 0 #222, 4px 4px 0 rgba(0,0,0,0.5);
+  letter-spacing: 2px;
+  white-space: nowrap;
+  display: inline-block;
 }
 
 .banner-text {
@@ -214,4 +222,37 @@
   50% {
     opacity: 0.5;
   }
+}
+
+.animation-fullwidth {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 0;
+  transform: translateX(-50%);
+  margin: 40px 0 0 0;
+  padding: 0;
+  overflow: visible;
+  z-index: 1;
+}
+.animation-runner {
+  position: relative;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  animation: run-across 12s linear infinite;
+}
+@keyframes run-across {
+  0% { left: -400px; }
+  100% { left: 100vw; }
+}
+.cat-sprite {
+  width: 120px;
+  height: 120px;
+  image-rendering: pixelated;
+}
+.hero-subtitle {
+  font-size: 4.2rem;
 }

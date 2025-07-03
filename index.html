@@ -40,63 +40,31 @@
       <!-- Hero Section -->
       <main class="container">
         <div class="hero">
-          <h1 class="hero-title">
-            Смарт мани концепция<span class="emoji">🤖</span
-            ><span class="emoji">📊</span>
-          </h1>
-          <p class="hero-subtitle">
-            Лайв аналитика, прогнозы<br />
-            и полная автоматизация.
+          <h1 class="hero-title" style="white-space:nowrap; color:#fff; letter-spacing:0.04em;">Смарт мани концепция🤖📊</h1>
+          <p class="hero-subtitle" style="color:#aaa; font-size:0.8em; letter-spacing:0.01em;">
+            Лайв аналитика, прогнозы<br />и полная автоматизация.
           </p>
           <button class="btn-cta" onclick="openModal('registerModal')">
             Попробовать ▶
           </button>
         </div>
-
-        <div class="chart-layout">
+        <div class="chart-layout" style="justify-content:flex-start; gap:3rem;">
           <div class="chart-container">
-            <img
-              src="img/chart.webp"
-              alt="Pixel trading chart"
-              class="chart-image"
-            />
+            <img src="img/chart.webp" alt="Pixel trading chart" class="chart-image" />
           </div>
-          <div class="chart-labels">
+          <div class="chart-labels" style="font-size:28px; color:#aafaff; align-self:center;">
             <div class="chart-label">FOREX</div>
             <div class="chart-label">INDEX</div>
             <div class="chart-label">METALL</div>
-            <div class="chart-label">
-              CRYPTO<sup class="soon">soon</sup>
-            </div>
+            <div class="chart-label">CRYPTO<sup class="soon">soon</sup></div>
           </div>
         </div>
 
         <!-- Animation Section -->
-        <div class="animation-section">
-          <div class="animation-container">
-            <div class="banner-runner">
-              <div class="smartmoney-banner">
-                <span class="banner-text">
-                  <span class="letter" style="--delay: 0">S</span>
-                  <span class="letter" style="--delay: 1">M</span>
-                  <span class="letter" style="--delay: 2">A</span>
-                  <span class="letter" style="--delay: 3">R</span>
-                  <span class="letter" style="--delay: 4">T</span>
-                  <span class="letter" style="--delay: 5">M</span>
-                  <span class="letter" style="--delay: 6">O</span>
-                  <span class="letter" style="--delay: 7">N</span>
-                  <span class="letter" style="--delay: 8">E</span>
-                  <span class="letter" style="--delay: 9">Y</span>
-                </span>
-              </div>
-            </div>
-            <div class="mario-runner">
-              <img
-                src="img/mario.gif"
-                alt="Running Mario"
-                class="mario-sprite"
-              />
-            </div>
+        <div class="animation-fullwidth">
+          <div class="animation-runner">
+            <img src="img/mario.gif" alt="Mario" class="cat-sprite" />
+            <span class="smartmoney-banner">SMARTmoneY</span>
           </div>
         </div>
 
@@ -169,7 +137,7 @@
                   <td class="bot-cell">⚡ Мгновенно</td>
                 </tr>
                 <tr>
-                  <td class="row-label">Эмо��ии</td>
+                  <td class="row-label">Эмоций</td>
                   <td class="human-cell">😡 Страх, жадность, FOMO</td>
                   <td class="bot-cell">❌ Без эмоций</td>
                 </tr>
@@ -344,7 +312,7 @@
                 name="password"
                 class="form-input"
                 required
-                placeholder="•���••••••"
+                placeholder="••••••••"
                 minlength="6"
               />
               <div class="error-message" id="registerPasswordError"></div>
