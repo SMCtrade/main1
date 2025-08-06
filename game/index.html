@@ -92,6 +92,7 @@
         <div class="controls">
             <p>Управление: ← → ↑ ↓ или WASD</p>
             <p>Пробел - пауза</p>
+            <p id="startMessage" style="color: #f39c12; font-weight: bold; margin-top: 10px;">Нажмите любую стрелку или WASD для начала игры!</p>
         </div>
         
         <div class="game-over" id="gameOver">
@@ -107,6 +108,7 @@
         const scoreElement = document.getElementById('score');
         const gameOverElement = document.getElementById('gameOver');
         const finalScoreElement = document.getElementById('finalScore');
+        const startMessageElement = document.getElementById('startMessage');
 
         // Игровые переменные
         const gridSize = 20;
@@ -174,7 +176,7 @@
 
         // Обновление игры
         function updateGame() {
-            if (!gameRunning || gamePaused) return;
+            if (!gameRunning || gamePaused || (dx === 0 && dy === 0)) return;
 
             const head = { x: snake[0].x + dx, y: snake[0].y + dy };
 
@@ -221,6 +223,7 @@
             gameRunning = true;
             gamePaused = false;
             gameOverElement.style.display = 'none';
+            startMessageElement.style.display = 'block';
             generateFood();
         }
 
@@ -246,6 +249,7 @@
                     if (dx !== 1) {
                         dx = -1;
                         dy = 0;
+                        startMessageElement.style.display = 'none';
                     }
                     break;
                 case 'arrowright':
@@ -253,6 +257,7 @@
                     if (dx !== -1) {
                         dx = 1;
                         dy = 0;
+                        startMessageElement.style.display = 'none';
                     }
                     break;
                 case 'arrowup':
@@ -260,6 +265,7 @@
                     if (dy !== 1) {
                         dx = 0;
                         dy = -1;
+                        startMessageElement.style.display = 'none';
                     }
                     break;
                 case 'arrowdown':
@@ -267,6 +273,7 @@
                     if (dy !== -1) {
                         dx = 0;
                         dy = 1;
+                        startMessageElement.style.display = 'none';
                     }
                     break;
             }
